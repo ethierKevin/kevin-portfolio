@@ -1,14 +1,14 @@
 {
-  "id": 21156797862,
-  "name": "Trout Brook",
+  "id": 21201959627,
+  "name": "treadmill quickie before some weights",
   "type": "Run",
-  "start_date": "2026-11-28T14:47:50Z",
-  "start_date_local": "2026-11-28T09:47:50Z",
+  "start_date": "2026-12-02T12:51:50Z",
+  "start_date_local": "2026-12-02T07:51:50Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 13001.9,
-  "moving_time_s": 3698,
-  "elapsed_time_s": 3783,
-  "total_elevation_gain_m": 63.0,
-  "average_speed_mps": 3.516,
-  "average_heartrate": 147.9
+  "distance_m": 5798.6,
+  "moving_time_s": 1802,
+  "elapsed_time_s": 1802,
+  "total_elevation_gain_m": 0,
+  "average_speed_mps": 3.218,
+  "average_heartrate": 131.7
 }
