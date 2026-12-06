@@ -1,14 +1,14 @@
 {
-  "id": 21201959627,
-  "name": "treadmill quickie before some weights",
+  "id": 21239413346,
+  "name": "Yeah buddy!",
   "type": "Run",
-  "start_date": "2026-12-02T12:51:50Z",
-  "start_date_local": "2026-12-02T07:51:50Z",
+  "start_date": "2026-12-05T14:33:59Z",
+  "start_date_local": "2026-12-05T09:33:59Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 5798.6,
-  "moving_time_s": 1802,
-  "elapsed_time_s": 1802,
-  "total_elevation_gain_m": 0,
-  "average_speed_mps": 3.218,
-  "average_heartrate": 131.7
+  "distance_m": 14631.7,
+  "moving_time_s": 4133,
+  "elapsed_time_s": 4216,
+  "total_elevation_gain_m": 133.0,
+  "average_speed_mps": 3.54,
+  "average_heartrate": 151.6
 }
