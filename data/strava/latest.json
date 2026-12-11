@@ -1,14 +1,14 @@
 {
-  "id": 21286153314,
-  "name": "I'll be back.",
+  "id": 21302311921,
+  "name": "Afternoon Run",
   "type": "Run",
-  "start_date": "2026-12-09T12:48:40Z",
-  "start_date_local": "2026-12-09T07:48:40Z",
+  "start_date": "2026-12-10T21:48:15Z",
+  "start_date_local": "2026-12-10T16:48:15Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 11755.0,
-  "moving_time_s": 3153,
-  "elapsed_time_s": 3580,
-  "total_elevation_gain_m": 67.0,
-  "average_speed_mps": 3.728,
-  "average_heartrate": 151.9
+  "distance_m": 6538.9,
+  "moving_time_s": 2086,
+  "elapsed_time_s": 2086,
+  "total_elevation_gain_m": 0,
+  "average_speed_mps": 3.135,
+  "average_heartrate": 140.2
 }
