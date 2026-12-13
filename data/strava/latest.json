@@ -1,14 +1,14 @@
 {
-  "id": 21308954740,
-  "name": "just some usual miles, gym later",
+  "id": 21321695898,
+  "name": "Little Marathon effort Sandwich",
   "type": "Run",
-  "start_date": "2026-12-11T12:50:27Z",
-  "start_date_local": "2026-12-11T07:50:27Z",
+  "start_date": "2026-12-12T14:23:31Z",
+  "start_date_local": "2026-12-12T09:23:31Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 12934.6,
-  "moving_time_s": 3885,
-  "elapsed_time_s": 4014,
-  "total_elevation_gain_m": 96.0,
-  "average_speed_mps": 3.329,
-  "average_heartrate": 141.0
+  "distance_m": 14522.7,
+  "moving_time_s": 3987,
+  "elapsed_time_s": 3987,
+  "total_elevation_gain_m": 123.0,
+  "average_speed_mps": 3.643,
+  "average_heartrate": 157.6
 }
