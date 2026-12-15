@@ -1,14 +1,14 @@
 {
-  "id": 21334209914,
-  "name": "Quick few",
+  "id": 21345142453,
+  "name": "other half",
   "type": "Run",
-  "start_date": "2026-12-13T13:36:43Z",
-  "start_date_local": "2026-12-13T08:36:43Z",
+  "start_date": "2026-12-14T17:19:43Z",
+  "start_date_local": "2026-12-14T12:19:43Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 5437.0,
-  "moving_time_s": 1675,
-  "elapsed_time_s": 1735,
-  "total_elevation_gain_m": 36.0,
-  "average_speed_mps": 3.246,
-  "average_heartrate": 142.4
+  "distance_m": 6484.0,
+  "moving_time_s": 1958,
+  "elapsed_time_s": 1970,
+  "total_elevation_gain_m": 57.0,
+  "average_speed_mps": 3.312,
+  "average_heartrate": 146.0
 }
