@@ -1,14 +1,14 @@
 {
-  "id": 21366867293,
-  "name": "Do I chop my hair or leave it as is??",
+  "id": 21377786813,
+  "name": "recovery effort with tempo HR",
   "type": "Run",
-  "start_date": "2026-12-16T13:00:12Z",
-  "start_date_local": "2026-12-16T08:00:12Z",
+  "start_date": "2026-12-17T10:03:56Z",
+  "start_date_local": "2026-12-17T05:03:56Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 12901.0,
-  "moving_time_s": 3603,
-  "elapsed_time_s": 3615,
-  "total_elevation_gain_m": 88.0,
-  "average_speed_mps": 3.581,
-  "average_heartrate": 155.8
+  "distance_m": 8011.4,
+  "moving_time_s": 2469,
+  "elapsed_time_s": 2469,
+  "total_elevation_gain_m": 0,
+  "average_speed_mps": 3.245,
+  "average_heartrate": 153.7
 }
