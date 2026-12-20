@@ -1,14 +1,14 @@
 {
-  "id": 21377786813,
-  "name": "recovery effort with tempo HR",
+  "id": 21400762637,
+  "name": "peace has cost you your strength victory has defeated you",
   "type": "Run",
-  "start_date": "2026-12-17T10:03:56Z",
-  "start_date_local": "2026-12-17T05:03:56Z",
+  "start_date": "2026-12-19T14:36:12Z",
+  "start_date_local": "2026-12-19T09:36:12Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 8011.4,
-  "moving_time_s": 2469,
-  "elapsed_time_s": 2469,
-  "total_elevation_gain_m": 0,
-  "average_speed_mps": 3.245,
-  "average_heartrate": 153.7
+  "distance_m": 16193.0,
+  "moving_time_s": 4647,
+  "elapsed_time_s": 4658,
+  "total_elevation_gain_m": 129.0,
+  "average_speed_mps": 3.485,
+  "average_heartrate": 143.3
 }
