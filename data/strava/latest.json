@@ -1,14 +1,14 @@
 {
-  "id": 21400762637,
-  "name": "peace has cost you your strength victory has defeated you",
+  "id": 21413522859,
+  "name": "Lunch Run",
   "type": "Run",
-  "start_date": "2026-12-19T14:36:12Z",
-  "start_date_local": "2026-12-19T09:36:12Z",
+  "start_date": "2026-12-20T17:58:46Z",
+  "start_date_local": "2026-12-20T12:58:46Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 16193.0,
-  "moving_time_s": 4647,
-  "elapsed_time_s": 4658,
-  "total_elevation_gain_m": 129.0,
-  "average_speed_mps": 3.485,
-  "average_heartrate": 143.3
+  "distance_m": 6275.0,
+  "moving_time_s": 2072,
+  "elapsed_time_s": 2076,
+  "total_elevation_gain_m": 41.0,
+  "average_speed_mps": 3.028,
+  "average_heartrate": 135.4
 }
