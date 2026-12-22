@@ -1,14 +1,14 @@
 {
-  "id": 21413522859,
-  "name": "Lunch Run",
+  "id": 21420456421,
+  "name": "got a little merry last night",
   "type": "Run",
-  "start_date": "2026-12-20T17:58:46Z",
-  "start_date_local": "2026-12-20T12:58:46Z",
+  "start_date": "2026-12-21T12:47:53Z",
+  "start_date_local": "2026-12-21T07:47:53Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 6275.0,
-  "moving_time_s": 2072,
-  "elapsed_time_s": 2076,
-  "total_elevation_gain_m": 41.0,
-  "average_speed_mps": 3.028,
-  "average_heartrate": 135.4
+  "distance_m": 13756.5,
+  "moving_time_s": 4185,
+  "elapsed_time_s": 4185,
+  "total_elevation_gain_m": 107.0,
+  "average_speed_mps": 3.287,
+  "average_heartrate": 137.4
 }
