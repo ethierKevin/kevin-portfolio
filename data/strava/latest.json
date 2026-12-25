@@ -1,14 +1,14 @@
 {
-  "id": 21432413716,
-  "name": "down the ladder and into the sauna \ud83d\ude0e",
+  "id": 21456848154,
+  "name": "All I want for Christmas is some damn sun!",
   "type": "Run",
-  "start_date": "2026-12-22T12:48:19Z",
-  "start_date_local": "2026-12-22T07:48:19Z",
+  "start_date": "2026-12-24T14:37:00Z",
+  "start_date_local": "2026-12-24T09:37:00Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 9693.3,
-  "moving_time_s": 2750,
-  "elapsed_time_s": 2750,
+  "distance_m": 13160.8,
+  "moving_time_s": 3652,
+  "elapsed_time_s": 3823,
   "total_elevation_gain_m": 0,
-  "average_speed_mps": 3.525,
-  "average_heartrate": 141.6
+  "average_speed_mps": 3.604,
+  "average_heartrate": 161.4
 }
