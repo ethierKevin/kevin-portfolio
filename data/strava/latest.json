@@ -1,14 +1,14 @@
 {
-  "id": 21456848154,
-  "name": "All I want for Christmas is some damn sun!",
+  "id": 21503301941,
+  "name": "dub",
   "type": "Run",
-  "start_date": "2026-12-24T14:37:00Z",
-  "start_date_local": "2026-12-24T09:37:00Z",
+  "start_date": "2026-12-28T21:03:06Z",
+  "start_date_local": "2026-12-28T16:03:06Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 13160.8,
-  "moving_time_s": 3652,
-  "elapsed_time_s": 3823,
+  "distance_m": 6461.2,
+  "moving_time_s": 1853,
+  "elapsed_time_s": 1853,
   "total_elevation_gain_m": 0,
-  "average_speed_mps": 3.604,
-  "average_heartrate": 161.4
+  "average_speed_mps": 3.487,
+  "average_heartrate": 142.9
 }
