@@ -1,14 +1,14 @@
 {
-  "id": 21510127525,
-  "name": "the latest in running technology, the treadmill",
+  "id": 21522811071,
+  "name": "snowy recovery",
   "type": "Run",
-  "start_date": "2026-12-29T13:05:13Z",
-  "start_date_local": "2026-12-29T08:05:13Z",
+  "start_date": "2026-12-30T12:50:06Z",
+  "start_date_local": "2026-12-30T07:50:06Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 11511.8,
-  "moving_time_s": 3155,
-  "elapsed_time_s": 3324,
-  "total_elevation_gain_m": 0,
-  "average_speed_mps": 3.649,
-  "average_heartrate": 148.5
+  "distance_m": 8074.1,
+  "moving_time_s": 2679,
+  "elapsed_time_s": 2683,
+  "total_elevation_gain_m": 56.0,
+  "average_speed_mps": 3.014,
+  "average_heartrate": 129.0
 }
