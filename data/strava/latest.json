@@ -1,14 +1,14 @@
 {
-  "id": 21522811071,
-  "name": "snowy recovery",
+  "id": 21535122712,
+  "name": "twenty four minutes of vitamin T to close out 26'",
   "type": "Run",
-  "start_date": "2026-12-30T12:50:06Z",
-  "start_date_local": "2026-12-30T07:50:06Z",
+  "start_date": "2026-12-31T12:55:40Z",
+  "start_date_local": "2026-12-31T07:55:40Z",
   "timezone": "(GMT-05:00) America/New_York",
-  "distance_m": 8074.1,
-  "moving_time_s": 2679,
-  "elapsed_time_s": 2683,
-  "total_elevation_gain_m": 56.0,
-  "average_speed_mps": 3.014,
-  "average_heartrate": 129.0
+  "distance_m": 12227.3,
+  "moving_time_s": 3300,
+  "elapsed_time_s": 3350,
+  "total_elevation_gain_m": 0,
+  "average_speed_mps": 3.705,
+  "average_heartrate": 149.1
 }
